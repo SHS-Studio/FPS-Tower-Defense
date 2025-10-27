@@ -4,16 +4,18 @@
 TagManager:
   serializedVersion: 2
   tags:
-  - Weapon
-  - SecondCamera
-  - BulletSpawn
-  - LevelPart
-  - Dummie
-  - TowerBase
-  - Tower
-  - UltraTower
-  - UltimateTower
-  - Main Tower
+  - Wall
+  - Metal
+  - Blood
+  - Dirt
+  - Concrete
+  - ExplosiveBarrel
+  - Target
+  - GasTank
+  - Metal (Static)
+  - Wood (Static)
+  - Dirt (Static)
+  - Wood
   layers:
   - Default
   - TransparentFX
@@ -21,16 +23,16 @@ TagManager:
   - 
   - Water
   - UI
-  - Tower
-  - MainBase
-  - Player
-  - Enemy
   - 
   - 
-  - 
-  - 
-  - 
-  - 
+  - Wall
+  - First Person View
+  - Character
+  - Post Processing
+  - Post Processing Weapon
+  - Post Processing Scope
+  - Invisible Wall
+  - Projectile
   - 
   - 
   - 
